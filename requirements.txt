@@ -1,0 +1,6 @@
+aiohttp
+fastapi
+uvicorn
+beautifulsoup4
+lxml
+selectolax
